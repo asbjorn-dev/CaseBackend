@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InfinityElectronics.Api/InfinityElectronics.Api.csproj" />
+    <Project Path="src/InfinityElectronics.ErpSync/InfinityElectronics.ErpSync.csproj" />
+    <Project Path="src/InfinityElectronics.Shared/InfinityElectronics.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InfinityElectronics.Tests/InfinityElectronics.Tests.csproj" />
+  </Folder>
+</Solution>

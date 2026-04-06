@@ -1,0 +1,6 @@
+@InfinityElectronics.Api_HostAddress = http://localhost:5277
+
+GET {{InfinityElectronics.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

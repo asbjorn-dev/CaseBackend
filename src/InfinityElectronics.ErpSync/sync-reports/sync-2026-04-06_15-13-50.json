@@ -1,0 +1,12 @@
+{
+  "SyncedAt": "2026-04-06T15:13:50.442497+00:00",
+  "CategoryIssues": [],
+  "ProductIssues": [
+    {
+      "ErpId": "el-19",
+      "Severity": "warning",
+      "Field": "Category",
+      "Reason": "Ukendt kategori id \u0027camera\u0027 fra ERP. Sat til null"
+    }
+  ]
+}
